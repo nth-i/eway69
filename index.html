@@ -30,6 +30,8 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 84px; }
+
     body {
       background-color: var(--bg-page);
       color: var(--text-primary);
@@ -502,6 +504,7 @@
         <a href="#ecosystem">Ecosystem</a>
         <a href="#pilot">Partner Access</a>
       </nav>
+      <a href="#pilot" style="color: var(--nordic-blue); font-weight: 600;">Partner Access ↓</a>
       <a href="https://eway69.online" class="btn btn-primary">Launch Tracker →</a>
     </div>
   </header>
@@ -718,6 +721,10 @@ QoS: 1 | Payload: {"t": 68.4, "v": 24.1}</div>
           <form id="pilot-form" action="https://formsubmit.co/connect@eway69.com" method="POST" onsubmit="handlePilotSubmit(event)">
             <input type="hidden" name="_subject" value="eway69 Early Partner / Pilot Inquiry" />
             <input type="hidden" name="_captcha" value="false" />
+
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_autoresponse" value="Thank you for reaching out to eway69. We have received your Early Partner / Pilot inquiry and will review your silo integration requirements within 1 business day. — Team eway69 (connect@eway69.com)" />
+
             <input type="text" name="name" placeholder="Your Name &amp; Role" required />
             <input type="email" name="email" placeholder="Work Email" required />
             <select name="usecase" required>
